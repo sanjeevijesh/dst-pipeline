@@ -1,0 +1,121 @@
+:root{
+  --bg:#0b1020;
+  --panel:#0f1724;
+  --muted:#9aa7c1;
+  --accent:#7dd3fc;
+  --card:#111827;
+  --glass: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--bg),#06070b);
+  color: #e6eef8;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+  padding:24px;
+}
+
+.app{
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.header h1{margin:0;font-size:20px}
+.header-actions button{margin-left:8px}
+
+.main{
+ display:grid;
+ grid-template-columns: 420px 1fr;
+ gap:18px;
+}
+
+.form{
+  background:var(--panel);
+  padding:16px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.5);
+}
+
+.form h2{margin-top:0}
+.form label{
+  display:block;
+  margin-bottom:10px;
+  font-size:13px;
+  color:var(--muted);
+}
+.form input, .form textarea{
+  width:100%;
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.04);
+  background:var(--glass);
+  color:inherit;
+  outline:none;
+  margin-top:6px;
+}
+
+.form-actions{
+  display:flex;
+  gap:8px;
+  margin-top:10px;
+}
+
+button{
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  background:var(--accent);
+  color:#012;
+  cursor:pointer;
+}
+button.secondary{ background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted) }
+button.danger{ background:#ef4444; color:white }
+
+.right .controls{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.list .card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:12px;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.card-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:8px;
+}
+
+.card-date{color:var(--muted);}
+.card-actions{display:flex;gap:8px;margin-top:8px;}
+.card-body p{margin:6px 0;color:var(--muted)}
+
+.empty{
+  color:var(--muted);
+  background:var(--panel);
+  padding:12px;
+  border-radius:10px;
+}
+
+.footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+@media (max-width:900px){
+  .main{grid-template-columns:1fr}
+}
